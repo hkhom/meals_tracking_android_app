@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Час Поїсти</string>
+
+    <string name="notif_channel_reminders">Нагадування про їжу</string>
+    <string name="notif_channel_reminders_desc">Нагадування «Час поїсти?» тричі на день</string>
+
+    <string name="reminder_title">ЧАС ПОЇСТИ?</string>
+    <string name="action_i_ate">Я поїв</string>
+    <string name="action_snooze">Ще 10 хв</string>
+
+    <string name="meal_breakfast">Сніданок</string>
+    <string name="meal_lunch">Обід</string>
+    <string name="meal_dinner">Вечеря</string>
+    <string name="meal_sos">SOS</string>
+
+    <string name="status_logged">Поїв(ла)</string>
+    <string name="status_missed">Пропущено</string>
+    <string name="status_pending">Чекає</string>
+
+    <string name="label_source">Джерело</string>
+    <string name="source_ready_made">Готову їжу</string>
+    <string name="source_self_cooked">Приготував(ла) сам(а)</string>
+    <string name="label_what_exactly">Що саме</string>
+    <string name="hint_what_exactly">Наприклад: йогурт і банан</string>
+    <string name="action_save">Зберегти</string>
+
+    <string name="sos_button">SOS Нема їжі</string>
+    <string name="sos_title">Що можна швидко приготувати</string>
+    <string name="sos_tier_1">⚡ 3 хв</string>
+    <string name="sos_tier_2">🍳 5–10 хв</string>
+    <string name="sos_tier_3">👨‍🍳 10–20 хв</string>
+    <string name="sos_ate_something">Я щось поїв(ла)</string>
+
+    <string name="home_title">Сьогодні</string>
+    <string name="history_title">Історія</string>
+    <string name="history_filter_today">Сьогодні</string>
+    <string name="history_filter_week">Тиждень</string>
+    <string name="history_filter_month">Місяць</string>
+    <string name="history_filter_all">Все</string>
+    <string name="export_csv">Експортувати CSV</string>
+    <string name="history_empty">Ще немає записів за цей період</string>
+
+    <string name="nav_home">Сьогодні</string>
+    <string name="nav_history">Історія</string>
+</resources>
